@@ -20,7 +20,7 @@ The site is structured so each section has a different job instead of repeating 
 - **TrackBorn** — backlog; no announced restart, release or presentation date.
 - **Online MMA concept** — moved to backlog; no near-term development is planned.
 - **Seed Isles** — backlog; no announced restart, release or presentation date.
-- **Mobile MMA Sim demo** — available on itch.io; the historical Android target was **30 November 2026**, subject to Google Play testing, review and approval. Android launch status is not confirmed here.
+- **Mobile MMA Sim demo** — v3.1.0.22 released on itch.io only. Google Play launch tentatively expected January–February 2027, subject to approval; no confirmed date.
 - **Mobile MMA Sim — PC Edition** — Windows-first internal v1.0.0 candidate; 106/108 bundled and independent automated checks passed, with two intermittent failures and full Windows/manual acceptance still open.
 - **Beneath the Borrowed Light** — live on itch.io; internal v0.23.7 audio-focused candidate passed 150 automated checks, with real-browser/device listening still required before publication.
 
