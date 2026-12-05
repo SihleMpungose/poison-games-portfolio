@@ -14,7 +14,7 @@ The site is structured so each section has a different job instead of repeating 
 
 ## Current focus — 5 December 2026
 
-- **Mobile MMA Sim — mobile Full Edition** — released and actively supported; recent installation, updating and save reliability work currently appears stable, with continued monitoring.
+- **Mobile MMA Sim — mobile Full Edition** — v3.2.0.0 live on Google Play; the community-voted localisation update adds Latin American Spanish, Brazilian Portuguese and Korean alongside English. The itch.io localisation update is coming soon.
 - **Unwritten Meridian — Book One** — remains in Early Access; a fresh focused testing window is active, with no new public version or wider-release date claimed from that testing.
 - **Fandom** — working title for a short exploratory project introduced in December 2026. More details and an itch.io page coming soon; follow the website for updates. No release date announced.
 - **TrackBorn** — backlog; no announced restart, release or presentation date.
