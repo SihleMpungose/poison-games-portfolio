@@ -12,14 +12,15 @@ The site is structured so each section has a different job instead of repeating 
 - **Community** — where each Slow Poison Games channel is used.
 - **Devlog** — dated updates and decisions.
 
-## Current focus — 17 November 2026
+## Current focus — 5 December 2026
 
 - **Mobile MMA Sim — mobile Full Edition** — released and actively supported; recent installation, updating and save reliability work currently appears stable, with continued monitoring.
 - **Unwritten Meridian — Book One** — remains in Early Access; a fresh focused testing window is active, with no new public version or wider-release date claimed from that testing.
-- **TrackBorn** — active development; a recent internal PC build reached v0.6.0 with automated progression/regression checks passing. Windows testing is still pending. No planned release or presentation/reveal date.
+- **Fandom** — working title for a short exploratory project introduced in December 2026. More details and an itch.io page coming soon; follow the website for updates. No release date announced.
+- **TrackBorn** — backlog; no announced restart, release or presentation date.
 - **Online MMA concept** — moved to backlog; no near-term development is planned.
-- **Seed Isles** — confirmed 2D title in private development. No newer public build/testing milestone is being announced yet; no planned release or presentation/reveal date.
-- **Mobile MMA Sim demo** — available on itch.io; Android launch is targeted for **30 November 2026**, subject to Google Play testing, review and approval.
+- **Seed Isles** — backlog; no announced restart, release or presentation date.
+- **Mobile MMA Sim demo** — available on itch.io; the historical Android target was **30 November 2026**, subject to Google Play testing, review and approval. Android launch status is not confirmed here.
 - **Mobile MMA Sim — PC Edition** — Windows-first internal v1.0.0 candidate; 106/108 bundled and independent automated checks passed, with two intermittent failures and full Windows/manual acceptance still open.
 - **Beneath the Borrowed Light** — live on itch.io; internal v0.23.7 audio-focused candidate passed 150 automated checks, with real-browser/device listening still required before publication.
 
@@ -27,8 +28,8 @@ The site is structured so each section has a different job instead of repeating 
 
 - **Active support/testing:** Mobile MMA Sim mobile, Mobile MMA Sim Demo, and Unwritten Meridian.
 - **PC development:** Mobile MMA Sim PC Edition has reached an internal v1.0.0 candidate; Windows acceptance remains open.
-- **In development:** TrackBorn and Seed Isles, both without announced release or presentation dates.
-- **Backlog:** Online MMA concept.
+- **New exploration:** Fandom (working title), introduced December 2026; itch.io page coming soon.
+- **Backlog:** TrackBorn, Seed Isles and Online MMA Sim; no announced restart, release or presentation dates.
 - **Concept drafts:** unnamed simulation, strategy, story-driven and long-term 3D ideas shown only at a high level; these are not announced games or production commitments.
 
 ## Public game links
@@ -78,4 +79,4 @@ Official legal pages are hosted under `/legal/`.
 - Unwritten Meridian — Book One: Terms + Privacy
 - Beneath the Borrowed Light: Terms + Privacy
 
-TrackBorn and Seed Isles will receive public legal pages when their release builds and data practices are ready to describe accurately.
+Legal pages for future public games will be added when their release builds and data practices are ready to describe accurately.
