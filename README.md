@@ -47,7 +47,7 @@ The site is structured so each section has a different job instead of repeating 
 
 - X / Twitter: https://x.com/PoisonGamesSM
 - Facebook: https://www.facebook.com/share/14o7RKUEV2E/
-- Discord: https://discord.gg/B3WQaUgSg
+- Discord: https://discord.gg/BXCdfecfK6
 
 ## Brand identity
 
